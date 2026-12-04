@@ -81,6 +81,7 @@ h2 { margin-bottom: .8rem; font-size: clamp(1.8rem, 3vw, 2.7rem); line-height: 1
 .prose h2:not(:first-child) { margin-top: 2.4rem; }
 .prose p { margin-bottom: 1rem; color: #52635c; }
 .side-panel { padding: 1.7rem; background: #edf1e8; }
+.profile-photo { width: 100%; max-width: 180px; border-radius: 6px; display: block; margin: 0 auto 1.2rem; }
 .side-panel h2 { font-size: 1.8rem; }
 .interest-list { display: grid; gap: .65rem; margin: 1.3rem 0; padding: 0; list-style: none; }
 .interest-list li { padding-bottom: .55rem; border-bottom: 1px solid #d5dfd1; color: #52635c; }
