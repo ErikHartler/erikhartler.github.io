@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV – Erik Hartler | Senior Utvecklare & DevOps</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+            --tag-bg: #eff6ff;
+            --tag-text: #1d4ed8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 3rem 2.5rem;
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+            border: 4px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            flex-shrink: 0;
+            background-color: #334155;
+        }
+
+        .header-info {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .header-info h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.4rem;
+        }
+
+        .header-info .subtitle {
+            font-size: 1.15rem;
+            color: #93c5fd;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .header-info .summary {
+            font-size: 0.98rem;
+            color: #e2e8f0;
+            max-width: 680px;
+            margin-bottom: 1.25rem;
+        }
+
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            font-size: 0.9rem;
+        }
+
+        .contact-bar a {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 0.4rem 0.85rem;
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+        .contact-bar a:hover {
+            background: rgba(255, 255, 255, 0.22);
+        }
+
+        .print-btn {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 0.9rem;
+            align-self: flex-start;
+            transition: background 0.2s;
+        }
+
+        .print-btn:hover {
+            background: #2563eb;
+        }
+
+        /* Layout Grid */
+        .main-grid {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+        }
+
+        /* Sidebar */
+        aside {
+            background-color: #f1f5f9;
+            padding: 2rem 1.75rem;
+            border-right: 1px solid var(--border);
+        }
+
+        .sidebar-section {
+            margin-bottom: 2.25rem;
+        }
+
+        .sidebar-section h2 {
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--primary);
+            border-bottom: 2px solid #cbd5e1;
+            padding-bottom: 0.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .sidebar-list {
+            list-style: none;
+        }
+
+        .sidebar-list li {
+            margin-bottom: 0.85rem;
+            font-size: 0.9rem;
+        }
+
+        .sidebar-list strong {
+            display: block;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .sidebar-list span {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .footnote {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .skill-group {
+            margin-bottom: 1rem;
+        }
+
+        .skill-group-title {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+        }
+
+        .tag {
+            background: var(--tag-bg);
+            color: var(--tag-text);
+            border: 1px solid #bfdbfe;
+            font-size: 0.76rem;
+            font-weight: 500;
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+        }
+
+        .interest-tags .tag {
+            background: #e2e8f0;
+            color: #334155;
+            border-color: #cbd5e1;
+        }
+
+        /* Main Content */
+        main {
+            padding: 2.25rem 2.5rem;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.75rem;
+        }
+
+        .section-header h2 {
+            font-size: 1.35rem;
+            color: var(--primary);
+        }
+
+        .search-box {
+            padding: 0.45rem 0.85rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            width: 260px;
+            font-family: inherit;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: var(--primary-light);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+        }
+
+        /* Timeline / Assignments */
+        .timeline {
+            position: relative;
+            padding-left: 1.5rem;
+            border-left: 2px solid #cbd5e1;
+        }
+
+        .job-card {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .job-card:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .job-card::before {
+            content: '';
+            position: absolute;
+            left: -1.92rem;
+            top: 0.35rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary-light);
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px var(--primary-light);
+        }
+
+        .job-card.featured {
+            background: #f8fafc;
+            padding: 1.25rem;
+            border-radius: 8px;
+            border: 1px solid #bfdbfe;
+            margin-left: -0.5rem;
+        }
+
+        .job-card.featured::before {
+            left: -1.45rem;
+            top: 1.5rem;
+            background: #16a34a;
+            box-shadow: 0 0 0 2px #16a34a;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .job-company {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .job-period {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
+            background: #eff6ff;
+            padding: 0.15rem 0.6rem;
+            border-radius: 999px;
+        }
+
+        .job-role {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .job-desc {
+            font-size: 0.93rem;
+            color: #334155;
+            margin-bottom: 0.75rem;
+        }
+
+        .job-tech {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            background: #f1f5f9;
+            padding: 0.5rem 0.75rem;
+            border-radius: 6px;
+        }
+
+        .job-tech strong {
+            color: var(--text-main);
+        }
+
+        .toggle-older-btn {
+            background: #f1f5f9;
+            color: var(--primary);
+            border: 1px solid #cbd5e1;
+            padding: 0.65rem 1.25rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 1rem;
+            transition: background 0.2s;
+        }
+
+        .toggle-older-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 850px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+            aside {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+            }
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .contact-bar {
+                justify-content: center;
+            }
+Use code with caution.
+.print-btn {
+align-self: center;
+}
+}
+/* Print styles */
+@media print {
+body {
+background: white;
+padding: 0;
+}
+.container {
+box-shadow: none;
+max-width: 100%;
+}
+.print-btn, .search-box, .toggle-older-btn {
+display: none !important;
+}
+.older-jobs {
+display: block !important;
+}
+header {
+background: #1e3a8a !important;
+-webkit-print-color-adjust: exact;
+print-color-adjust: exact;
+}
+}
+
+
+Erik Hartler
+Senior Systemutvecklare • Integration • Test & DevOps
+Mycket senior utvecklare (född 1959) som brinner för att integrera systemutveckling med automatisering för både test och DevOps, samt modern AI-integration.
+✉ Erik_hartler@hotmail.com
+☎ 0708-101 923
+in LinkedIn
+
+Skriv ut / Spara PDF
+Kärnkompetens
+Språk & Ramverk
+
+C#
+.NET 7 / 8 / 10
+.NET Core / Framework
+TypeScript
+JavaScript
+React
+HTMX
+Blazor
+PowerShell
+Bash
+C++
+
+AI & Integration
+
+LLM / Qwen3.5
+OpenCode
+RESTful API
+SOAP / WCF
+Certifikat
+Microservices
+
+Databas & Data Warehouse
+
+MS SQL Server
+T-SQL
+Data Warehouse
+Database Tuning
+Oracle PL/SQL
+DB2
+SQLite
+
+DevOps, Test & Metodik
+
+Azure DevOps
+Octopus Deploy
+Docker / Swarm
+Git / BitBucket
+Playwright
+xUnit / SpecFlow
+TDD / BDD
+ELK-stacken
+SAFe / Scrum
+
+
+Utbildning
+Anställningar & Bolag
+• Under studietiden
+
+** Egna bolag där Erik arbetat hos kund i konsultuppdrag
+Intressen
+
+Löpning
+Duolingo
+Landstället
+Familj & vänner
+
+
+Uppdrag & Erfarenhet
+
+Polismyndigheten (Senaste uppdraget)
+Mars 2025 – Nov 2026
+
+Teknisk produktspecialist / Utvecklare / Driftsättning & Applikationsstöd
+Heltidsuppdrag med fokus på utveckling, driftsättning och applikationsstöd av system för motverkande av penningtvätt under både Windows och Linux. Huvuddelen har bestått av applikationsintegrationer mot AI med uppkoppling via certifikat, där en stor del av utvecklingen skett i interaktion med AI. Mentorskap har ingått i rollen.
+Teknik: Visual Studio 2026/2022, .NET 7/8/10, C#, OpenCode, LLM, Qwen3.5, PowerShell, Bash, SQL Server, SQLite, Octopus Deploy, BitBucket, Git, ELK-stacken, Elastic Search, WinLogbeat, Docker, Docker Swarm, Playwright, REST/SOAP API, TypeScript, JavaScript, React, HTMX, HTML5/CSS3, SAFe, TDD, Certifikat.
+
+Swedbank
+Maj 2023 – Sept 2024
+
+Databasutvecklare
+Arbetade som databasutvecklare i data warehouse-applikationen STARS. Fokus låg på utveckling och konfiguration av system för värdepappersaffärer och regelefterlevnad (EMIR och MiFIR).
+Teknik: Visual Studio 2019, SQL Server, T-SQL, Stored procedures/functions/triggers, Database tuning, C#, SqlSearch, Azure DevOps, BitBucket, Git/GitFlow, TDD, Data Warehouse.
+
+Länsförsäkringar
+Jan 2022 – April 2023
+
+Backendutvecklare, Systemintegration & DevOps
+Arbetade som backendutvecklare med stort inslag av testautomatisering, DevOps och mentorskap.
+Teknik: Visual Studio 2019/2022, C#, .NET Core 3.1, .NET 6, LINQ, MS SQL Server 2019, Azure DevOps, Git, PowerShell, xUnit, SpecFlow, BDD/TDD, Scrum, SAFe, REST API, SqlKata, Postman, Locust, ReadyAPI, NeoLoad, Hybrid NoSQL, Splunk, Clean Architecture, SonarQube.
+
+IVO (Inspektionen för vård och omsorg)
+2021
+
+Fullstackutvecklare & DevOps
+Arbetade från januari 2021 som DevOps- och fullstackutvecklare i interna utvecklingsprojekt.
+Teknik: Visual Studio 2019, C#, .NET Core 3.1, .NET Framework 4.7/4.8, Blazor, ASP.NET Core MVC, MS SQL Server 2019, Azure DevOps, CI/CD, GitFlow, Selenium, MSTest, BDD/TDD, Clean Architecture, JavaScript, React, HTML5/CSS3, PowerBI, Scrum/Kanban, SAFe.
+
+Polismyndigheten
+Jan 2019 – Dec 2020
+
+Systemutvecklare & Integrationsutvecklare
+Arbetade initialt i ett webbutvecklingsprojekt och därefter som integrationsutvecklare för både externa och interna dataflöden, inklusive test av andra utvecklares kod.
+Teknik: Visual Studio 2017, C#, .NET Framework 4.7, LINQ, Entity Framework, MS SQL Server 2016, Docker, Azure DevOps, GitFlow, Selenium, xUnit/JUnit, BDD/TDD, JavaScript, React, HTML5/CSS3, REST API, Grafana.
+
+Folksam / KPA
+Nov 2017 – Nov 2018
+
+DevOps, Utveckling & Test
+Ingick i ett DevOps-team på 7 personer som stöttade leveransteam på totalt 70 personer kring tjänstepensionslösningar för KPA Liv. Ansvarade för regressionstester, testautomatisering, gated check-in/deployment samt mentorskap.
+Teknik: Visual Studio 2017, C#, .NET Framework 4.8, MS SQL Server 2016, Selenium, MSTest, Octopus, Azure DevOps, BizTalk, Microservices, WCF, Web API, REST, XML/CSV/JSON, Elastic Stack, BDD/TDD, SAFe.
+
+Handelsbanken
+Maj 2017 – Nov 2017
+
+Systemutvecklare & Test
+En av tre utvecklare i ett projekt för kreditriskrapportering till europeiska riksbanker utifrån nya EU-regelverk. Arbetade brett med gränssnitt, backend och databaser.
+Teknik: Visual Studio 2015, C#, .NET Framework 4, Entity Framework 6, MS SQL Server 2014/2016, DB2 stordator, NSubstitute, MSTest, MVC, Web API, React, JavaScript, Ajax/jQuery, ReadyRoll, GitFlow, TDD.
+
+Strukturinvest Fondkommission AB
+Dec 2016 – Maj 2017
+
+Systemutvecklare
+Vidareutveckling av system för kunder, depåer, förmedlare, värdepapper och orderläggning med fokus på prestanda, stabilitet och datakvalitet inför systemutfasning.
+Teknik: Visual Studio 2015, C#, .NET Framework 4, DevExpress, Web Forms, MVC, Entity Framework 6, WCF, MS SQL Server 2014, MSTest, xUnit, RESTful API, XML/XSLT/WSDL, GitFlow.
+
+Skandia
+Jan 2016 – Dec 2016
+
+Systemutvecklare & Test
+Utveckling och test av system för provisionshantering, bokföringsavstämning och riskhantering.
+Teknik: Visual Studio 2013/2015, C#, .NET Framework 4, WinForms, MVC, Entity Framework, MS SQL Server 2008–2014, DB2, SSIS, MS HPC, SpecFlow, BDD/TDD, React, Clean Architecture, SAFe.
+
+Aviatum
+Dec 2015 – Jan 2016
+
+Systemutvecklare
+Stöd kring system för kunder, depåer, förmedlare och värdepapperstransaktioner inför utfasning.
+Teknik: Visual Studio 2015, C#, LINQ, REST, WebForms, MS SQL Server 2008, XML, IIS, HTML5/CSS3.
+
+Scania
+2013 – 2015
+
+Systemutvecklare
+Systemutveckling, krav- och testanalys samt CI/CD i agila team.
+Teknik: Visual Studio 2010–2015, C#, Entity Framework 4–6, ASP.NET MVC 4, Web API, WCF/SOAP, MS SQL Server 2008/2012, TypeScript, JavaScript, React, SpecFlow, BDD/TDD, Microservices, JIRA, TFS, GitFlow, SAFe.
+
+ICA
+Mars 2012 – Dec 2012
+
+Systemutvecklare, Data Warehouse & Support ERP
+Utveckling och förvaltning av applikationer för distribution av pris- och logistikinformation från centrala system till central planering och enskilda handlare.
+Teknik: VB.NET, VB6, Visual Studio 2008, MS Access, Oracle PL/SQL 9, ClearCase, GitFlow, Citrix, Toad.
+
+SE-Banken
+Maj 2011 – Jan 2012
+
+Systemutvecklare, Data Warehouse & Support
+Förvaltning och nyutveckling i systemet AMODS (data warehouse och datatvätt för fondinformation) med dygnet-runt-drift samt migrering från VB6 till VB.NET.
+Teknik: C#, VB.NET, VB6, MS SQL Server 2005, T-SQL, SSIS, SSRS, WCF, SOAP/REST, MQ, Python, Jira, TFS.
+
+Tieto / Handelsbanken / Öhman / Skandiabanken
+April 2010 – April 2011
+
+Systemutvecklare, Utbildare, Analytiker & Integratör
+Vidareutveckling av värdepapperssystemet Abasec med Handelsbanken, Öhman Fondkommission och Skandiabanken som slutkunder.
+Teknik: C#, .NET Framework 4, WCF, MS SQL Server 2008, T-SQL, VB6, XML/XSLT/WSDL, SoapUI, BDD/TDD, Clean Architecture.
+
+If Skadeförsäkring
+2007 – 2009
+
+Systemansvarig & Systemutvecklare ERP
+Huvudansvarig för systemet Motor 2000 (motorförsäkringar för företag). Ledde utredning och konvertering av större kodbas från VB6 och C++ 6.0 till VB.NET enligt Scrum, samt mentorskap.
+Teknik: VB.NET 3.5, VB6, MS C++ 6.0, C#, Python, IBM MQ, COM+, MS SQL Server 2005, ASP.NET WebForms, WCF, TFS, Scrum.
+
+Handelsbanken
+2006
+
+Databas & Systemutveckling
+
+Teknik: MS SQL Server 6/7/2005, SSIS, Visual Basic 6, VBScript, COM+/MTS, IBM MQ, Rational ClearCase, XML.
+
+Wan2LAN
+2005
+
+Systemutveckling & Integration
+Dator- och telefoniintegrationslösningar (CTI) åt slutkunder.
+Teknik: TAPI 3.0, VB6, MS SQL Server, ActiveX, Callbridge TU, Siemensväxlar, Microsoft CRM.
+
+Siemens Business Services
+2004 – 2005
+
+Handledning, Drift & Programmering
+Införande av driftsorganisation för AS/400 och SQL Server 2000, utveckling av driftsrutiner, second line support, ETL och prestandatuning samt mentorskap.
+Teknik: AS/400 (iSeries), CL, RPG/ILE, DDS, SQL Server 2000, DTS, Windows Server 2000/2003, Java, Eclipse, Gradle.
+
+Smaka på Stockholm m.fl.
+2003 – 2005
+
+IT-arkitekt & Systemutvecklare (CMS / Webb / Databas)
+Utveckling, konvertering och förvaltning av Content Management System och webbplatsen smakapastockholm.se med stöd för både Windows- och Mac-webbläsare.
+Teknik: VB.NET, ASP.NET, VB6, ASP, MS SQL Server 2000, T-SQL, HTML, JavaScript, CSS, IIS.
+
+Teleca
+2004
+
+Systemutveckling, Test & Integration
+Kommunikationslösningar mellan mobiltelefon och dator samt configuration management i ClearCase.
+Teknik: Visual Studio 2003, C++, MFC 7.0, MAPI, vCard, ClearCase.
+
+PRV – UMTS – Akademiska Hus (via Ralip)
+2000 – 2005
+
+Systemutvecklare & Mentor
+Arkitektur- och databasfrågor i produktutveckling och kundspecifika projekt.
+Teknik: Java, C++/MFC 5–6, .NET 1.0, MS Access, MySQL 5.0.
+
+Ericsson
+2000 – 2002
+
+Systemutvecklare (Tems Linkplanner)
+Heltidsutveckling av klientapplikation och COM/ActiveX-komponenter för radionätsplanering samt third line support.
+Teknik: C++ 6.0, Visual Studio, VB6, Oracle, MS SQL Server 7.0, Access, ClearCase, VSS, Scrum/RUP.
+
+Svenska Volkswagen (via Connecta)
+2000
+
+Systemutvecklare & Mentor
+Nyutveckling av intranät och ActiveX-komponenter för medelstora och större svenska företag.
+Teknik: VB 6.0, ActiveX, MTS, MS SQL Server 7.0, ASP, VBScript, JavaScript, IBM MQ.
+
+Telia och ABB (via DocNet)
+Okt 1999 – April 2000
+
+Systemutvecklare – Webb
+Installation, test och utveckling av webbaserad workflow-programvara i skandinavisk miljö.
+Teknik: MS SQL Server 7.0, Oracle PL/SQL, VB 6.0, ASP, JavaScript, VBScript, GlobalDoc, Contempus.Archive.
+
+Ericsson Data & AT&T-Unisource Sv AB
+1998
+
+Drifts-DBA & Webbutvecklare
+Utveckling och underhåll av mellanskiktsgenerator i treskiktslösning mot Oracle-databaser samt webbutveckling.
+Teknik: Oracle PL/SQL, Solaris (Unix), Erwin, ASP, VBScript, MS SQL Server 7.0, IIS.
+
+SE-Banken
+1996 – 1997
+
+Systemutvecklare – Riskberäkningar
+Utveckling av applikationer för avancerade matematiska risk- och kreditvärdighetsberäkningar.
+Teknik: Visual Basic 5.0, Access 2.0/7.0, SQL Server 6.0.
+
+Global One
+1995 – 1998
+
+Systemutvecklare, Data Warehouse, Mentor & IT-arkitekt
+Utveckling och förvaltning av annonsordersystem samt integrationer mot affärssystemet IFS.
+Teknik: MS Access, PL/SQL, IFS ERP.
+
+Ericsson Radio
+1995 – 1997
+
+Systemutvecklare, Data Warehouse, Mentor & IT-arkitekt
+Uppbyggnad av data warehouse-lösning, inköpsrutiner och gemensamt klassbibliotek i PowerBuilder samt handledning av utvecklare.
+Teknik: PowerBuilder 4.0/5.0, Oracle 7.1, PL/SQL, HP-Unix, Windows NT 4.0.
+
+Tidigare uppdrag & anställningar (1984 – 1994)
+1984 – 1994
+
+Systemutvecklare ERP, Stordator, AS/400 & Utbildare
+Utredning.
+Överföringslänk och konverterare av prislistor från AS/400 till Macintosh/PageMaker (ThinkC, IDEA).
+Modul för fraktsedelshantering integrerad med STYR/400 i AS/400.
+Utveckling av annonsorderhantering (ERP).
+Förstudie Order & Lager (ERP).
+Exportdeklarationsmodul integrerad med STAR/38 samt kursledare i LANSA.
+Systemutvecklare och utbildare.
+Systemutvecklare ERP i stordator (Mainframe) och AS/400 med fokus på EDI/EDIFACT-kommunikation.
+Systemutvecklare ERP och Bankgirosystem.
+Teknik: Mainframe, AS/400 (iSeries), S/38, DB2/400, RPG, CL, CMD, DDS, LANSA, ThinkC (C++ Mac), EDIFACT/EDI.
+
+
+Visa tidigare uppdrag (1984 – 2012)
+
+
+
+const searchInput = document.getElementById('jobSearch');
+const olderJobsContainer = document.getElementById('olderJobs');
+const toggleOlderBtn = document.getElementById('toggleOlderBtn');
+const jobCards = document.querySelectorAll('.job-card');
+let olderExpanded = false;
+toggleOlderBtn.addEventListener('click', () => {
+olderExpanded = !olderExpanded;
+olderJobsContainer.classList.toggle('hidden', !olderExpanded);
+toggleOlderBtn.textContent = olderExpanded
+? 'Dölj tidigare uppdrag (1984 – 2012)'
+: 'Visa tidigare uppdrag (1984 – 2012)';
+});
+searchInput.addEventListener('input', (e) => {
+const query = e.target.value.toLowerCase().trim();
+if (query.length > 0) {
+olderJobsContainer.classList.remove('hidden');
+toggleOlderBtn.classList.add('hidden');
+} else {
+olderJobsContainer.classList.toggle('hidden', !olderExpanded);
+toggleOlderBtn.classList.remove('hidden');
+}
+jobCards.forEach(card => {
+const text = card.textContent.toLowerCase();
+card.style.display = text.includes(query) ? 'block' : 'none';
+});
+});
