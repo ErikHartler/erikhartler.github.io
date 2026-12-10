@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1997/xhtml">
+  <!-- Swedish -->
+  <url>
+    <loc>https://erikhartler.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/om-mig.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/om-mig.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/om-mig.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/uppdrag.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/uppdrag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/uppdrag.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/kompetens.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/kompetens.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/kompetens.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/kontakt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/kontakt.html"/>
+  </url>
+  <!-- English -->
+  <url>
+    <loc>https://erikhartler.github.io/eng/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/eng/om-mig.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/om-mig.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/om-mig.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/eng/uppdrag.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/uppdrag.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/uppdrag.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/eng/kompetens.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/kompetens.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/kompetens.html"/>
+  </url>
+  <url>
+    <loc>https://erikhartler.github.io/eng/kontakt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erikhartler.github.io/eng/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://erikhartler.github.io/kontakt.html"/>
+  </url>
+</urlset>
